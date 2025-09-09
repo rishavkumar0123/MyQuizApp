@@ -1,0 +1,17 @@
+main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.startQuiz{
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  border: 2px solid blue;
+  background: white;
+  color: blue;
+  border-radius: 6px;
+  cursor: pointer;
+}
